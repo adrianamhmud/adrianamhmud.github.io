@@ -636,7 +636,7 @@ var DOC1 = "JVBERi0xLjcNCiW1tbW1DQoxIDAgb2JqDQo8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAw
   /* butterflies (glass = side view, rainbow = top view) */
   var W = window.innerWidth, H = window.innerHeight;
   window.addEventListener('resize', function () { W = window.innerWidth; H = window.innerHeight; });
-  var nF = small ? 1 : 2, bfs = [];
+  var nF = 0, bfs = [];
   for (i = 0; i < nF; i++) {
     var kind = ['gl', 'rb', 'pk'][i % 3];
     el = document.createElement('div'); el.className = 'bf ' + kind;
