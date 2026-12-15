@@ -238,6 +238,8 @@ nav ul a:hover, nav ul a.on { background: rgba(242,200,184,.14); color: var(--pe
 .facts span { font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; padding: 7px 15px; border-radius: 999px; border: 1px solid var(--line); color: var(--peach); background: rgba(255,255,255,.04); }
 .goal { border-radius: 22px; padding: 28px; background: linear-gradient(145deg, rgba(154,26,49,.6), rgba(60,10,24,.7)); border: 1px solid rgba(242,200,184,.3); }
 .goal h3 { color: var(--peach); }
+.goal-solo { max-width: 760px; padding: 36px 40px; }
+.goal-solo p { font-family: var(--serif); font-weight: 400; font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.35; color: var(--cream); }
 .goal p { color: var(--tx); }
 
 
@@ -535,13 +537,13 @@ footer { margin-top: 90px; padding: 30px 6vw 36px; border-top: 1px solid var(--l
     <div class="cyl" id="cyl">
       <div class="cy" style="--i:0"><div class="cy-img" style="background-image:var(--img-utm)"></div>
         <div class="cy-box"><div><span class="yr">2026 – Present</span><h3>Universiti Teknologi Malaysia</h3><p class="prog">Bachelor of Computer Science (Data Engineering)</p></div>
-        <p class="res">CGPA — · No results yet. Will be updated after the first semester.</p></div></div>
+        <p class="res">Currently studying.</p></div></div>
       <div class="cy" style="--i:1"><div class="cy-img" style="background-image:var(--img-kmns)"></div>
         <div class="cy-box"><div><span class="yr">2025 / 2026</span><h3>Kolej Matrikulasi Negeri Sembilan</h3><p class="prog">Matriculation · Physical Science</p></div>
-        <p class="res">CGPA <span class="num">4.00</span> · Completed the Physical Science programme.</p></div></div>
+        <p class="res">Holder of the Matriculation Certificate.</p></div></div>
       <div class="cy" style="--i:2"><div class="cy-img" style="background-image:var(--img-smaiwp)"></div>
         <div class="cy-box"><div><span class="yr">2020 – 2024</span><h3>SMA MAIWP KL</h3><p class="prog">Secondary school, Kuala Lumpur</p></div>
-        <p class="res">SPM <span class="num">11A</span> · Sat for the Sijil Pelajaran Malaysia (SPM) 2024.</p></div></div>
+        <p class="res">Holder of the Sijil Pelajaran Malaysia (SPM) certificate, 2024.</p></div></div>
     </div>
   </div>
 
@@ -553,17 +555,9 @@ footer { margin-top: 90px; padding: 30px 6vw 36px; border-top: 1px solid var(--l
 
 <!-- ===== 07 PERSONAL BACKGROUND & GOAL ===== -->
 <section id="background">
-  <div class="sec-head"><span class="lbl">07 — Background</span><h2>Personal <em>background</em> &amp; goal</h2></div>
-  <div class="bg-card glass">
-    <div>
-      <h3>Background</h3>
-      <p>I grew up in Kuala Lumpur and now live in Selangor. Moving from school to matriculation and then to UTM has taught me to adapt quickly, stay curious and keep learning one step at a time.</p>
-      <div class="facts"><span>Kuala Lumpur → Selangor</span><span>UTM Student</span><span>Data Engineering</span><span>Malay / English</span></div>
-    </div>
-    <div class="goal">
-      <h3>My goal</h3>
-      <p>After graduating, I want to work as a Data Engineer at a multinational company, building reliable data pipelines that help people make better decisions.</p>
-    </div>
+  <div class="sec-head"><span class="lbl">07 — Goal</span><h2>My <em>goal</em></h2></div>
+  <div class="goal goal-solo">
+    <p>After graduating, I want to work as a Data Engineer at a multinational company, building reliable data pipelines that help people make better decisions.</p>
   </div>
 </section>
 
@@ -805,7 +799,7 @@ var DOC1 = "JVBERi0xLjcNCiW1tbW1DQoxIDAgb2JqDQo8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAw
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !rep.hidden) closeRep(false); });
 
   /* ----- page counter (which "page" of the portfolio you are on) ----- */
-  var secs = [['overview', 'Overview'], ['projects', 'Project'], ['studied', 'Studied'], ['skills', 'Skills'], ['reports', 'Reports'], ['education', 'Education'], ['background', 'Background'], ['contact', 'Contact']];
+  var secs = [['overview', 'Overview'], ['projects', 'Project'], ['studied', 'Studied'], ['skills', 'Skills'], ['reports', 'Reports'], ['education', 'Education'], ['background', 'Goal'], ['contact', 'Contact']];
   var total = secs.length, pad = function (x) { return (x < 10 ? '0' : '') + x; };
   var fp = document.getElementById('fpages');
   secs.forEach(function (s, i) {
