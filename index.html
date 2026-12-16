@@ -300,6 +300,19 @@ footer > *:not(.ribbon) { position: relative; z-index: 1; }
 .cy-box .res { margin-top: 5px; font-size: .7rem; color: #fff; line-height: 1.35; }
 @media (max-width: 900px) { .cyl-stage { --cw: min(420px, 80vw); }  .cyl-stage { --R: 280px; } .fl-b { width: 150px; height: 190px; opacity: .4; } .fl-a { width: 240px; height: 240px; } }
 
+/* education timeline */
+.timeline { position: relative; max-width: 560px; padding-left: 30px; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 12px; bottom: 12px; width: 2px; background: linear-gradient(180deg, var(--soft), var(--maroon) 90%, transparent); border-radius: 2px; }
+.tl-item { position: relative; display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: center; padding: 7px 0; }
+.tl-item::before { content: ""; position: absolute; left: -30px; top: 50%; width: 16px; height: 16px; margin-top: -8px; border-radius: 50%; background: var(--bg0); border: 2px solid var(--soft); box-shadow: 0 0 0 5px rgba(228,140,151,.15); }
+.tl-photo { aspect-ratio: 3 / 2; border-radius: 16px; background-size: cover; background-position: center; border: 1px solid rgba(242,200,184,.45); box-shadow: 0 14px 34px rgba(0,0,0,.4); transition: .3s; }
+.tl-item:hover .tl-photo { transform: translateY(-4px); }
+.tl-text .yr { font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 600; color: var(--peach); }
+.tl-text h3 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; line-height: 1.1; color: var(--cream); margin: 4px 0 4px; }
+.tl-text .prog { font-size: .84rem; color: var(--mut); font-weight: 300; }
+.tl-text .res { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line); font-size: .84rem; color: var(--tx); }
+@media (max-width: 700px) { .tl-item { grid-template-columns: 130px 1fr; gap: 12px; align-items: start; padding: 10px 0; } .timeline { padding-left: 26px; } .tl-item::before { left: -26px; top: 22px; margin-top: 0; } .tl-text h3 { font-size: 1.1rem; } .tl-text .prog, .tl-text .res { font-size: .76rem; } }
+
 /* ===== LIGHT MODE ===== */
 .theme-btn { flex: none; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--peach2); background: transparent; color: var(--peach); font-size: 1rem; line-height: 1; cursor: pointer; transition: .25s; }
 .theme-btn:hover { background: var(--peach); color: var(--bg1); }
@@ -548,25 +561,21 @@ footer { margin-top: 90px; padding: 30px 6vw 36px; border-top: 1px solid var(--l
 
 <!-- ===== 07 EDUCATION & BACKGROUND ===== -->
 <section id="education">
-  <div class="sec-head"><span class="lbl">06 — Education</span><h2>Education &amp; <em>background</em></h2><p class="sec-sub">Rotates on its own. Press pause to read, or drag to turn it.</p></div>
+  <div class="sec-head"><span class="lbl">06 — Education</span><h2>Education &amp; <em>background</em></h2></div>
 
-  <div class="cyl-stage" id="cylstage">
-    <div class="cyl" id="cyl">
-      <div class="cy" style="--i:0"><div class="cy-img" style="background-image:var(--img-utm)"></div>
-        <div class="cy-box"><div><span class="yr">2026 – Present</span><h3>Universiti Teknologi Malaysia</h3><p class="prog">Bachelor of Computer Science (Data Engineering)</p></div>
-        <p class="res">Currently studying.</p></div></div>
-      <div class="cy" style="--i:1"><div class="cy-img" style="background-image:var(--img-kmns)"></div>
-        <div class="cy-box"><div><span class="yr">2025 / 2026</span><h3>Kolej Matrikulasi Negeri Sembilan</h3><p class="prog">Matriculation · Physical Science</p></div>
-        <p class="res">Holder of the Matriculation Certificate.</p></div></div>
-      <div class="cy" style="--i:2"><div class="cy-img" style="background-image:var(--img-smaiwp)"></div>
-        <div class="cy-box"><div><span class="yr">2020 – 2024</span><h3>SMA MAIWP KL</h3><p class="prog">Secondary school, Kuala Lumpur</p></div>
-        <p class="res">Holder of the Sijil Pelajaran Malaysia (SPM) certificate, 2024.</p></div></div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-photo" style="background-image:var(--img-utm)"></div>
+      <div class="tl-text"><span class="yr">2026 – Present</span><h3>Universiti Teknologi Malaysia</h3><p class="prog">Bachelor of Computer Science (Data Engineering)</p><p class="res">Currently studying.</p></div>
     </div>
-  </div>
-
-  <div class="wheel-ctl">
-    <div class="wdots" id="edots"></div>
-    <button class="wbtn" id="eplay" aria-label="Pause">❚❚</button>
+    <div class="tl-item">
+      <div class="tl-photo" style="background-image:var(--img-kmns)"></div>
+      <div class="tl-text"><span class="yr">2025 / 2026</span><h3>Kolej Matrikulasi Negeri Sembilan</h3><p class="prog">Matriculation · Physical Science</p><p class="res">Holder of the Matriculation Certificate.</p></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-photo" style="background-image:var(--img-smaiwp)"></div>
+      <div class="tl-text"><span class="yr">2020 – 2024</span><h3>SMA MAIWP KL</h3><p class="prog">Secondary school, Kuala Lumpur</p><p class="res">Holder of the Sijil Pelajaran Malaysia (SPM) certificate, 2024.</p></div>
+    </div>
   </div>
 </section>
 
@@ -746,34 +755,7 @@ var DOC1 = "JVBERi0xLjcNCiW1tbW1DQoxIDAgb2JqDQo8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAw
       pRing.style.setProperty('--spin', (-p * ANG) + 'deg');
     } });
 
-  var cs = document.getElementById('cylstage'), cItems = [].slice.call(cs.querySelectorAll('.cy'));
-  var playBtn = document.getElementById('eplay'), userPaused = false, hovering = false, timer = null;
-  var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches, cylCtl;
-  function tickAuto() { if (!userPaused && !hovering && !rm && !document.hidden) cylCtl.next(); }
-  function restart() { clearInterval(timer); timer = setInterval(tickAuto, 3000); }
-  cylCtl = slider({ cyclic: true, start: 0, stage: cs, items: cItems, dots: document.getElementById('edots'),
-    px: function () { return cItems[0].offsetWidth * .85; },
-    onchange: restart, onpress: function () { hovering = true; }, onrelease: function () { },
-    apply: function (p) {
-      var cw = cItems[0].offsetWidth, R = cw * 1.6, n = cItems.length;
-      var D = 2 * Math.asin(Math.min(.98, (cw * .5) / R)) * 57.2958;
-      cs.style.setProperty('--R', R + 'px'); cs.style.setProperty('--D', D + 'deg'); cs.style.setProperty('--p', p);
-      cItems.forEach(function (c, i) {
-        var j = i + n * Math.round((p - i) / n);
-        if (c._j !== undefined && c._j !== j) {
-          c.style.transition = 'none'; c.style.opacity = 0; c.style.setProperty('--i', j); void c.offsetWidth;
-          c.style.transition = 'opacity .8s ease'; c.style.opacity = 1;
-        } else c.style.setProperty('--i', j);
-        c._j = j;
-      });
-    } });
-  window.addEventListener('pointerup', function (e) {
-    setTimeout(function () { hovering = false; }, 1500);
-  });
-  playBtn.addEventListener('click', function () { userPaused = !userPaused; playBtn.textContent = userPaused ? '▶' : '❚❚'; playBtn.setAttribute('aria-label', userPaused ? 'Play' : 'Pause'); });
-  restart();
-
-  /* ----- report page ----- */
+/* ----- report page ----- */
   var REP = {
     1: { poster: 'var(--poster1)', ar: '760 / 950', k: 'Industry Talk 01', title: 'Creative Thinking', by: 'Dr Zahari Othman', role: 'Director, Center for Teaching Thinking &amp; Innovation (CenT-TI)',
          meta: [['Date', '3 November 2026'], ['Time', '10 am to 6 pm'], ['Venue', 'BK1, Block N28']], file: '', pdf: true },
